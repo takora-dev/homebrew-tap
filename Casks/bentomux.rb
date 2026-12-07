@@ -1,8 +1,8 @@
 cask "bentomux" do
-  version "0.2.82"
-  sha256 "bbda74c3815f017266a64e0f6110f280383a6622102745bfc9bdd09f19e60601"
+  version "0.2.83"
+  sha256 "b05048eab99a530ab36be06d7ddb2260e6dbd85118aad71b45f3f3535a5e9f56"
 
-  url "https://github.com/takora-dev/bentomux/releases/download/v0.2.82/Bentomux_0.2.82_universal.dmg"
+  url "https://github.com/takora-dev/bentomux/releases/download/v0.2.83/Bentomux_0.2.83_universal.dmg"
   name "Bentomux"
   desc "Calm desktop for AI agent runtime workspaces"
   homepage "https://github.com/takora-dev/bentomux"
